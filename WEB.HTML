@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Name Display</title>
+</head>
+
+<body>
+
+    <h2>Enter Your Name</h2>
+
+    <input type="text" id="nameInput" placeholder="Type here">
+
+    <p>Your Name is: <span id="displayName"></span></p>
+
+    <script>
+        let inputBox = document.getElementById("nameInput");
+        let showName = document.getElementById("displayName");
+
+        inputBox.onkeyup = function () {
+            showName.innerHTML = inputBox.value;
+        };
+    </script>
+
+</body>
+</html>
